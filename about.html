@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>جامعة الفراهيدي | عن الجامعة والكليات</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="jscript.js" defer></script>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="index.html"><span class="mark">ف</span><span>جامعة الفراهيدي<small>AL-FARAHIDI UNIVERSITY</small></span></a>
+  <nav aria-label="التنقل الرئيسي"><a href="index.html">الرئيسية</a><a class="active" aria-current="page" href="about.html">عن الجامعة والكليات</a><a href="contact.html">تواصل معنا</a></nav>
+  <a class="official" href="https://uoalfarahidi.edu.iq/home/">الموقع الرسمي</a>
+</div></header>
+<main>
+  <section class="page-banner"><div class="container"><span class="kicker">عن الجامعة</span><h1>رحلة المعرفة والابتكار</h1><p>جامعة عراقية أهلية في العاصمة بغداد، تحمل اسم العالم الخليل بن أحمد الفراهيدي.</p></div></section>
+  <section class="container profile section">
+    <img src="classroom.webp" alt="صورة توضيحية لقاعة محاضرات">
+    <div><span class="kicker">نبذة تاريخية</span><h2>منذ عام 2012</h2><p>بحسب نبذة الجامعة الرسمية، بدأت مسيرتها عام 2012، بهدف تطوير التعليم العالي في العراق. وتعمل على إعداد طلبة يمتلكون المعرفة والمهارات العلمية والمهنية.</p>
+      <h3>أهداف الجامعة</h3><ul><li>الارتقاء بجودة التعليم والتعلم.</li><li>تعزيز البحث العلمي واستخدام التقنيات الحديثة.</li><li>تطوير المهارات المهنية والإسهام في خدمة المجتمع.</li></ul>
+      <a class="link" href="https://uoalfarahidi.edu.iq/home/about.php">اقرأ النبذة الرسمية</a></div>
+  </section>
+  <section class="container section" id="colleges">
+    <div class="section-title"><div><span class="kicker">التخصصات</span><h2>نماذج من كليات الجامعة</h2></div><div class="search"><label for="search">ابحث عن كلية</label><input type="search" id="search" placeholder="مثال: الصيدلة"></div></div>
+    <div class="filters" aria-label="تصفية الكليات">
+      <button type="button" class="selected" data-filter="all" aria-pressed="true">الكل</button><button type="button" data-filter="medical" aria-pressed="false">طبية</button><button type="button" data-filter="engineering" aria-pressed="false">هندسية</button><button type="button" data-filter="humanities" aria-pressed="false">إنسانية</button>
+    </div>
+    <div class="college-grid">
+      <article class="college" data-category="medical"><img src="pharmacy.webp" alt="صورة توضيحية لمختبر صيدلة"><div><h3>كلية الصيدلة</h3><p>تعليم علوم الأدوية وتنمية المهارات الصيدلانية.</p><a class="link" href="contact.html?college=pharmacy">استفسر عن الكلية</a></div></article>
+      <article class="college" data-category="medical"><img src="dentistry.webp" alt="صورة توضيحية لتدريب طلبة طب الأسنان"><div><h3>كلية طب الأسنان</h3><p>التعليم الطبي والمهارات السريرية في صحة الفم والأسنان.</p><a class="link" href="contact.html?college=dentistry">استفسر عن الكلية</a></div></article>
+      <article class="college" data-category="engineering"><img src="engineering.webp" alt="صورة توضيحية لمختبر هندسي"><div><h3>كلية الهندسة</h3><p>من تخصصاتها الهندسة المعمارية والذكاء الاصطناعي والطب الحياتي.</p><a class="link" href="contact.html?college=engineering">استفسر عن الكلية</a></div></article>
+      <article class="college" data-category="humanities"><img src="media.webp" alt="صورة توضيحية لاستوديو إعلامي"><div><h3>كلية الإعلام</h3><p>الإعلام والاتصال والإنتاج الإعلامي.</p><a class="link" href="contact.html?college=media">استفسر عن الكلية</a></div></article>
+      <article class="college" data-category="humanities"><img src="classroom.webp" alt="صورة توضيحية لطلبة في درس جامعي"><div><h3>كلية التربية</h3><p>إعداد كوادر تربوية وتطوير مهارات التعليم.</p><a class="link" href="contact.html?college=education">استفسر عن الكلية</a></div></article>
+    </div>
+    <p class="empty" id="empty" hidden>لا توجد نتائج مطابقة للبحث.</p>
+    <p class="note">هذه نماذج من الكليات، وليست قائمة كاملة. <a class="link" href="https://uoalfarahidi.edu.iq/home/colleges.php">قائمة الكليات الرسمية</a></p>
+  </section>
+</main>
+<footer><div class="container footer"><span>مشروع تعليمي مستقل عن جامعة الفراهيدي</span><a href="https://uoalfarahidi.edu.iq/home/">الموقع الرسمي للجامعة</a></div></footer>
+</body>
+</html>
